@@ -4,9 +4,6 @@ const nextConfig = {
   typescript: {
     tsconfigPath: './tsconfig.json',
   },
-  experimental: {
-    typedRoutes: true,
-  },
 };
 
 module.exports = nextConfig;

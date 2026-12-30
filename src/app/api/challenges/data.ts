@@ -77,7 +77,7 @@ export const CHALLENGES_DATA = [
     title: 'Input Drama',
     category: 'Injection',
     difficulty: 'Intermediate',
-    scenario: 'User input is concatenated into database queries: `SELECT * FROM users WHERE id = \'' + userId + '\'`',
+    scenario: "User input is concatenated into database queries: `SELECT * FROM users WHERE id = '` + userId + `'`",
     learningObjective: 'Understand query safety and parameterization',
     researchXpReward: 250,
     defenseXpReward: 125,
@@ -98,6 +98,7 @@ export const CHALLENGES_DATA = [
   {
     id: '9',
     slug: 'cross-origin-chaos',
+    title: 'Cross-Origin Chaos',
     category: 'CORS',
     difficulty: 'Advanced',
     scenario: 'CORS is configured with `Access-Control-Allow-Origin: *`. What\'s the risk?',
